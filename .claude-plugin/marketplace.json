@@ -1,0 +1,6 @@
+{
+  "name": "claude-open-in-ide",
+  "owner": { "name": "owlhyxxn", "url": "https://github.com/owlhyxxn" },
+  "metadata": { "description": "Open file links in Claude Code's desktop app in your own editor." },
+  "plugins": [{ "name": "open-in-ide", "source": "./" }]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "open-in-ide",
+  "version": "0.1.0",
+  "description": "Opens file links in Claude's replies in your editor (VS Code, Cursor, Windsurf or Zed) at the linked line, instead of the desktop app's file pane.",
+  "author": { "name": "owlhyxxn", "url": "https://github.com/owlhyxxn" },
+  "homepage": "https://github.com/owlhyxxn/claude-open-in-ide",
+  "repository": "https://github.com/owlhyxxn/claude-open-in-ide",
+  "license": "MIT",
+  "userConfig": {
+    "editor": {
+      "type": "string",
+      "title": "Editor",
+      "description": "The editor that opens a clicked file link. Its command-line launcher (code, cursor, windsurf or zed) must be on your PATH.",
+      "options": ["code", "cursor", "windsurf", "zed"],
+      "default": "code"
+    }
+  }
+}
